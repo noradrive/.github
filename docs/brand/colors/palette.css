@@ -1,0 +1,25 @@
+:root {
+  /* Core: the logo colours */
+  --nd-night: #0E1A26;   /* tile, dark ground, text on light */
+  --nd-snow: #EAF6FB;    /* platter, text on dark */
+  --nd-ice: #A9D8EA;     /* drive body */
+  --nd-glacier: #6EC1E4; /* status light, accent on dark */
+
+  /* Light theme */
+  --nd-canvas: #F5FAFC;    /* page */
+  --nd-surface: #FFFFFF;
+  --nd-line: #D3E4EC;
+  --nd-fg: #0E1A26;         /* 16.7:1 on canvas */
+  --nd-muted: #4E6070;      /* 6.2:1 on canvas */
+  --nd-accent: #1D6F95;     /* links, buttons: 5.3:1 on canvas */
+  --nd-on-accent: #FFFFFF;
+}
+[data-theme="dark"], .nd-dark {
+  --nd-canvas: #0E1A26;
+  --nd-surface: #152434;
+  --nd-line: #22364A;
+  --nd-fg: #EAF6FB;          /* 16.0:1 on night */
+  --nd-muted: #A6BCCB;    /* 8.9:1 on night */
+  --nd-accent: #6EC1E4;   /* 8.7:1 on night */
+  --nd-on-accent: #0E1A26;
+}
