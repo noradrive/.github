@@ -1,6 +1,6 @@
 :root {
   /* Core: the logo colours */
-  --nd-night: #0E1A26;   /* tile, dark ground, text on light */
+  --nd-night: #0E1A26;   /* dark ground, text on light */
   --nd-snow: #EAF6FB;    /* platter, text on dark */
   --nd-ice: #A9D8EA;     /* drive body */
   --nd-glacier: #6EC1E4; /* status light, accent on dark */
